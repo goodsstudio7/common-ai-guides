@@ -1,0 +1,70 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Backups
+backup/
+backups/
+*.bak
+*.old
+*.orig
+*_backup*
+
+# Cache / temp
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Database / dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.dmp
+
+# Uploads / generated media
+uploads/
+media/
+storage/
+editor_uploads/
+rss_downloaded_images/
+rss_wp_temp/
+
+# Secrets / keys / certs
+secrets.json
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# WordPress sensitive files
+wp-config.php
+wp-config-local.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
